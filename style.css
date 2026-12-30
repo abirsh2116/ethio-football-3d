@@ -1,0 +1,12 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101820;color:#fff;font-family:Arial,sans-serif;touch-action:none}
+canvas{display:block;width:100%;height:100%}#hud{position:fixed;z-index:2;top:10px;left:0;width:100%;display:flex;align-items:center;justify-content:center;gap:18px;pointer-events:none;text-shadow:0 2px 5px #000}
+.brand{position:absolute;left:12px;top:3px;font-weight:900;font-size:13px;letter-spacing:1px}.brand span{color:#ef3340}.score{display:flex;align-items:center;gap:10px;background:#07111dcc;border:1px solid #ffffff33;border-radius:12px;padding:8px 13px;font-size:12px}.score b{font-size:20px;color:#fff}.score span{color:#ddd;font-weight:bold}#clock{background:#07111dcc;border-radius:8px;padding:7px 10px;font-weight:bold}
+#message{position:absolute;top:48px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;color:#fff;background:#07111dbb;padding:6px 10px;border-radius:8px}
+#loading{position:fixed;z-index:5;inset:0;display:grid;place-items:center;background:#101820;font-size:20px;font-weight:bold}
+#controls{position:fixed;z-index:3;bottom:18px;left:0;right:0;display:flex;justify-content:space-between;align-items:end;padding:0 18px;pointer-events:none}
+.pad{width:150px;height:150px;position:relative;pointer-events:auto}.pad button,.actions button,#restart{border:1px solid #ffffff66;color:#fff;background:#07111dcc;font-weight:bold;box-shadow:0 3px 10px #0008;touch-action:none}
+.pad button{position:absolute;width:48px;height:48px;border-radius:12px;font-size:22px}.pad .up{top:0;left:51px}.pad .down{bottom:0;left:51px}.pad .left{left:0;top:51px}.pad .right{right:0;top:51px}
+.actions{display:flex;gap:10px;pointer-events:auto}.actions button{width:70px;height:70px;border-radius:50%;font-size:12px}.actions #shoot{background:#b51f2aee;border-color:#ff9da4}
+#restart{position:fixed;z-index:3;right:12px;top:55px;padding:7px 10px;border-radius:8px;font-size:11px}
+button:active{transform:scale(.94);background:#345}
+@media(min-width:700px){.pad{width:170px;height:170px}.pad button{width:54px;height:54px}.pad .up{left:58px}.pad .down{left:58px}.pad .left{top:58px}.pad .right{top:58px}.actions button{width:82px;height:82px}}
